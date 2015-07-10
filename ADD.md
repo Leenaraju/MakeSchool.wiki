@@ -12,10 +12,10 @@ Supp, Allrecipes, and BigOven are apps that have a similar feel to what UniChef 
 
 ## Technical 
 
-# External Services
+### External Services
 This app will use a recipe API that can pull recipes, ingredients, and nutrition info from a database of over 300,000 recipes. This app will also use Parse to save user profile/preferences. 
 
-# Screens
+### Screens
 Each screen (except for the login) will display a tab bar at the bottom for easy navigation.
 Login Screen - User can sign up or log in. This screen will not appear if the user is already logged in. 
 Explore Screen - This screen will allow users to scroll through recipes that fit their personalized preferences and click through recipes that interest them.
@@ -23,13 +23,13 @@ Recipe Screen - Users can see further details about ingredients, prep time, supp
 Grocery List Screen - Allow user to save items from recipes to their grocery lists. Checkboxes next to ingredients allow the user to  cross out items. Lists can also be cleared.
 Settings Screen - Page will appear after initial setup, but the tab bar button will allow the user to edit their preferences later on. 
 
-# View/View Controllers/Classes 
+### View/View Controllers/Classes 
 
-# Data Models
+### Data Models
 
 ## MVP Milestones
 
-# Tasks 
+### Tasks 
 -Finish Sketch Design
 -Implement Recipe API
 -Create classes/setup in Parse
