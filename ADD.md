@@ -1,16 +1,16 @@
-## Objective
+# Objective
 UniChef (name subject to change) is an app that allows people with minimal cooking skills to personalize their user profile according to diet, max prep time, max number of ingredients, cookware, and allergies in order to quickly sift through recipes and find/save recipes that are best suited for them. 
 
-## Audience
+# Audience
 The target audience includes college students and people that cook out of necessity rather than enjoyment. Users may also find the app useful if they don't have time to prepare extensive meals. This app can be used while preparing meals throughout the day (breakfast, lunch, dinner) or while grocery shopping. 
 
-## Experience
+# Experience
 
 Users should feel at ease when initially opening this app. The target audience (millennials who can't cook) expect clean design and fast-paced interactions to achieve instant results. Users presumably have limited time to waste on cooking and will likely choose to open this app out of necessity. Browsing through recipes should be the simplest experience possible for the target user. The intended design allows the user to quickly sift through recipes based on filtered preferences. If the user is already logged in and has set preferences, they will immediately be brought to the explore page. From there they can immediately select recipes to view, save, or add to their grocery lists. When
 
 Supp, Allrecipes, and BigOven are apps that have a similar feel to what UniChef is trying to achieve. 
 
-## Technical 
+# Technical 
 
 ### External Services
 This app will use a recipe API that can pull recipes, ingredients, and nutrition info from a database of over 300,000 recipes. This app will also use Parse to save user profile/preferences. 
@@ -27,7 +27,7 @@ Settings Screen - Page will appear after initial setup, but the tab bar button w
 
 ### Data Models
 
-## MVP Milestones
+# MVP Milestones
 
 ### Tasks 
 -Finish Sketch Design
